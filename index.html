@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BIG G MAZE</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="wrapper">
+    <h1>KAIJU MAZE</h1>
+
+    <div class="stage-shell">
+      <div id="mazeStage">
+        <img id="mazeImg" src="labirint.svg" alt="Labirint" />
+        <canvas id="trailCanvas"></canvas>
+        <img id="runnerSprite" src="destoroyah.png" />
+        <img id="godzillaSprite" src="godzilla.png" />
+      </div>
+    </div>
+
+    <div class="kaiju-panel">
+      <div class="kaiju-options">
+
+        <button class="kaiju-option active" data-sprite="destoroyah.png">
+          <img src="destoroyah.png">
+          <span>DESTOROYAH</span>
+        </button>
+
+        <button class="kaiju-option" data-sprite="gigan.png">
+          <img src="gigan.png">
+          <span>GIGAN</span>
+        </button>
+
+        <button class="kaiju-option" data-sprite="kingGhidorah.png">
+          <img src="kingGhidorah.png">
+          <span>KING GHIDORAH</span>
+        </button>
+
+        <button class="kaiju-option" data-sprite="mechagodzilla.png">
+          <img src="mechagodzilla.png">
+          <span>MECHAGODZILLA</span>
+        </button>
+
+      </div>
+    </div>
+
+    <div class="buttons">
+      <button id="startBtn" class="main-btn">ZAČNI</button>
+      <button id="resetBtn" class="main-btn">PONASTAVI</button>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="script.js"></script>
+</body>
+</html>
